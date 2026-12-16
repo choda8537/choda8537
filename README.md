@@ -4,9 +4,7 @@
 
 웹 개발과 디스코드 봇 개발을 하고 있습니다.
 
-- 🔭 현재 웹 애플리케이션과 디스코드 봇을 개발하고 있습니다
 - 🌱 Python, JavaScript, TypeScript, Elixir 등을 다루고 있습니다
-- 💬 웹 개발 / 디스코드 봇 관련 이야기 환영합니다
 - 📫 연락처: choda8537@daum.net
 
 ## 🛠 Tech Stack
